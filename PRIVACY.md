@@ -1,8 +1,8 @@
 # Talewind privacy policy
 
-Last changed: December 24, 2026
+Last changed: December 29, 2026
 
-**Talewind doesn't collect any information about you.**  It has no ads and no analytics, and its makers don't run a server that it reports to.  This policy covers Talewind, its watch app and Talewind Supporter.
+**Talewind doesn't collect any information about you on its own.**  It has no ads and no analytics.  The only thing its makers receive is feedback that you choose to send.  This policy covers Talewind, its watch app and Talewind Supporter.
 
 ## What stays on your phone
 
@@ -15,6 +15,7 @@ If you use Android's backup, your library and settings can be part of the backup
 | Service | What it receives |
 | --- | --- |
 | Your Audiobookshelf, Jellyfin or Plex server | Your sign-in, what you play and your place in it |
+| Your Subsonic music server | Your sign-in, your searches and the music you play |
 | Plex | The sign-in to your Plex account, to find your server |
 | Dropbox | Your sign-in, and requests to list and read your files.  Talewind can't change them.  It also asks for your account's email address, to show it to you in the app |
 | Other cloud storage | Requests for your files, through that service's own app |
@@ -24,9 +25,13 @@ If you use Android's backup, your library and settings can be part of the backup
 
 Online services can also see your internet address, as any website can, and they have their own privacy policies.
 
-## Problem reports
+## Feedback
 
-Talewind only makes a report when you ask it to.  It is built to leave out sign-ins, addresses and the names of your books, and you can read the report before you send it.  Reports go to a public page on GitHub, under your GitHub account, so anyone can read them.
+Talewind only sends a problem report or an idea when you ask it to.  An idea has your words and the versions of Talewind and Android.  A problem report also has details about your phone and what Talewind did lately.  It is built to leave out sign-ins, addresses and the names of your books, and you can read the report before you send it.
+
+Feedback becomes a public page on GitHub, so anyone can read it.  When you press Send, it gets there through a small service that Talewind's makers run at Cloudflare, without your name or account.  To stop spam, the service keeps a scrambled form of your internet address, which it stops using after a day.  If you submit it on GitHub yourself, it appears under your GitHub account.
+
+To have feedback removed, open an issue with a link to it.
 
 ## Clips
 
